@@ -8,10 +8,12 @@ acestream://4361bb8c0aa9f10ca0cbdda09a10d359ec13ece5
 acestream://5c87726b0b5be4e6747fc8018b6e3597ed6ab320
 #EXTINF:-1, DAZN LaLiga 1080p **
 acestream://fb3b18df795712466fb645236c32f0d96457da8a
+
 #EXTINF:-1, DAZN LaLiga 2 720p *
 acestream://174c9ecf57ee009eb21fbece19a5aeabda77033d
 #EXTINF:-1, DAZN LaLiga 2 1080p *
 acestream://45a8bd4bb13fa5951ad60a18f0ef31002821ea2d
+
 #EXTINF:-1, M+ LaLiga 720p *
 acestream://e80fc6192b49b080d9cc87f3f448dcb408a4c6e6
 #EXTINF:-1, M+ LaLiga 720p *
@@ -24,74 +26,64 @@ M+ LaLiga 1080p **
 acestream://faff1685aede16cf4347e3071f5b9d2d78e2b983
 #EXTINF:-1, M+ LaLiga 1080p **
 acestream://cb2d111a304bb5a1b9770e9f331148155045717d
+
 #EXTINF:-1, M+ LaLiga 2 1080p **
 acestream://e240473411c361c678dc7819e14ed83c5744e126
+
 #EXTINF:-1, M+ LaLiga 3 720p **
 acestream://233e6e8d2b70bcab7796dccbdcb03aca27bcebd2
 #EXTINF:-1, M+ LaLiga 3 1080p **
 acestream://80b709f5e05048a157b7aa2f8a5e24ce2f93ce55
+
 #EXTINF:-1, M+ LaLiga 4 720p **
 acestream://666bbd6900481911a6d85233d46f6a895139fa32
 #EXTINF:-1, M+ LaLiga 4 1080p *
 acestream://7fb2b63c9fe47472f88a7f510a21944f4bdf3ee1
 
+#EXTINF:-1, M+ Liga de Campeones 720p *
+acestream://567cfd867ccb1f07fe8d65e415841e3b32180af5
+#EXTINF:-1, M+ Liga de Campeones 720p **
+acestream://ac21a32b6a6eaded381caa508d1a83c796b36cba
+#EXTINF:-1, M+ Liga de Campeones 1080p *
+acestream://e880ab7163b092526a6c85c578d04a5a66658b9e
+#EXTINF:-1, M+ Liga de Campeones 1080p **
+acestream://0841f581fedc91402372e3c9bd6479be38b82342
+#EXTINF:-1, M+ Liga de Campeones 1080p **
+acestream://a04015db1c03bf7b0f58702fb253da3c3f375f65
 
+#EXTINF:-1, M+ Liga de Campeones 2 720p *
+acestream://08a08761320d722f21f5cd9d43062805ea848be6
+#EXTINF:-1, M+ Liga de Campeones 2 1080p *
+acestream://658946dcef46b8a61cf8d877ec3849b4bcd2a36b
+#EXTINF:-1, M+ Liga de Campeones 2 1080p **
+acestream://898687650f0735e2cb74669f6fb499cd4b8b25b6
 
+#EXTINF:-1, M+ Liga de Campeones 3 720p *
+acestream://21ba5e6ebbaf143331fbc7d5ec8296626c1d3f7d
+#EXTINF:-1, M+ Liga de Campeones 3 1080p *
+acestream://0463c6bb51aba60f56ac2d1e5ae73da08874ffd7
+#EXTINF:-1, M+ Liga de Campeones 3 1080p **
+acestream://4a8c459ada61a43bd27832acb4167e3fd38d1744
+#EXTINF:-1, M+ Liga de Campeones 3 1080p **
+acestream://53c1336a95fc25289ecc027763509a9bc95f0d27
 
-#EXTINF:-1, M+ LIGA DE CAMPEONES
-acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1, M+ LIGA DE CAMPEONES
-acestream://7d7a40296ff7ee8d842ba36ff3bfd50a0aec9ddf
-#EXTINF:-1, M+ LIGA DE CAMPEONES
-acestream://463c956dd6bf90bf91583752e0c633511e45a9e9
-#EXTINF:-1, M+ LIGA DE CAMPEONES
-acestream://68d1621b35cbabb84633b9fb82e81b03056ffe02
+#EXTINF:-1, M+ Liga de Campeones 4 720p **
+acestream://6ea6b7a3f7d55b68bc7249e06a9d1094eafaa9a5
+#EXTINF:-1, M+ Liga de Campeones 4 1080p *
+acestream://fe9b12d7022f160b896872a86926224b0cdca2ec
+#EXTINF:-1, M+ Liga de Campeones 4 1080p **
+acestream://83ecdb4034be5ef94508a2251324b78533dace47
+#EXTINF:-1, M+ Liga de Campeones 4 1080p **
+acestream://9dfce681b6d86bbfa1231a423a940f0869278181
 
-#EXTINF:-1, M+ LIGA DE CAMPEONES 2
-acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
-#EXTINF:-1, M+ LIGA DE CAMPEONES 2
-acestream://935afe310d3d04e88eafbb279cc6e2739140107c
-#EXTINF:-1, M+ LIGA DE CAMPEONES 2
-acestream://7984a4450c0e9e1584003ed58c0a2e95da20316a
-#EXTINF:-1, M+ LIGA DE CAMPEONES 2
-acestream://e4dc9305ef1933314ef31c9aa476e7eba38de6e8
-
-#EXTINF:-1, M+ LIGA DE CAMPEONES 3
-acestream://90f7941c6bf7ca4b18084a1dca7bc15b9b179373
-#EXTINF:-1, M+ LIGA DE CAMPEONES 3
-acestream://6b4bbb1d4b8b8687330a1954b3692274517748f7
-#EXTINF:-1, M+ LIGA DE CAMPEONES 3
-acestream://08c3670fbbee3ee7a06642b72d45e9eb3408da4f
-
-#EXTINF:-1, M+ LIGA DE CAMPEONES 4
-acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1, M+ LIGA DE CAMPEONES 4
-acestream://c6e038aa3938b4f6a58a212a08b324851a361048
-
-#EXTINF:-1, DAZN F1
-acestream://d65257bb934b73647374224fd62d836815804be2
-#EXTINF:-1, DAZN F1
-acestream://6d325cda6ed591647ef5e91edd043147bce8be30
-#EXTINF:-1, DAZN F1
-acestream://6d325cda6ed591647ef5e91edd043147bce8be30
-#EXTINF:-1, DAZN F1
-acestream://91823ce98b319e417da089e4b977eaa6a90a2218
-
-#EXTINF:-1, DAZN MOTOGP
-acestream://2a05a020dfe97aaa0665bb7551022868b2a88b36
-#EXTINF:-1, DAZN MOTOGP
-acestream://218137b5dc6bb17ec3df65019225ceb7ddeb37e6
-#EXTINF:-1, DAZN MOTOGP
-acestream://67432c0f35d043614507ffedf8200380ee428ffd
-#EXTINF:-1, DAZN MOTOGP
-acestream://7ad59ae667501a487ac7cc9f694d0f7446b30e55
-#EXTINF:-1, DAZN MOTOGP
-acestream://cf3b2fd13ef43c7e6c7effaf9065586dc46ad693
-
-#EXTINF:-1, EUROSPORT
-acestream://8522af51ae7189b12effabbb448dcb707195ce1a
-#EXTINF:-1, EUROSPORT
-acestream://48a589dbeab3544662fafd79888aada7d834cfe9
+#EXTINF:-1, Eurosport 1 1080p *
+acestream://6eb46f8c6239307901166d84139f6aa67a921226
+#EXTINF:-1, Eurosport 1 1080p **
+acestream://0888b61c3ea8ed10a26dea7b637acf3e13e3b07b
+#EXTINF:-1, Eurosport 2 720p **
+acestream://120d92a612b86953e34d301fb13be72863dce035
+#EXTINF:-1, Eurosport 2 1080p *
+acestream://a8fbe7918831df9d638a5b00f666276f9a522d7d
 
 #EXTINF:-1, M+ CINE ESPAÑOL
 acestream://dc044c79fcde8ed69ed4c878643b09f09e7ccb72
